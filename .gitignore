@@ -1,0 +1,11 @@
+# Binaries
+*.out
+
+# Artifacts
+# We KEEP the generated BPF files so users don't need clang/llvm
+# bpf_x86_bpfel.go
+# bpf_x86_bpfel.o
+
+# IDEs
+.idea/
+.vscode/
